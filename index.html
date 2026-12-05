@@ -7,50 +7,8 @@
   <meta name="description" content="Резюме руководителя digital-направления. Разработка, performance-маркетинг, аналитика и CRM для B2C.">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/uikit@3.25.31/dist/css/uikit.min.css">
   <script src="https://cdn.jsdelivr.net/npm/uikit@3.25.31/dist/js/uikit.min.js" defer></script>
-  <style>
-    :root { --ink: #172522; --muted: #526661; --accent: #156250; --line: #dce5e1; --tint: #f3f8f6; }
-    body { color: var(--ink); background: #fff; font-family: system-ui, sans-serif; line-height: 1.65; }
-    h1, h2, h3 { color: var(--ink); font-family: inherit; font-weight: 650; }
-    h1 { font-size: clamp(2.65rem, 7vw, 5.5rem); letter-spacing: -.07em; line-height: 1.04; margin: 0; }
-    h2 { font-size: clamp(1.65rem, 4vw, 2.5rem); letter-spacing: -.045em; }
-    h3 { font-size: 1.18rem; margin-bottom: .55rem; }
-    a, a:hover { color: var(--accent); }
-    :focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
-    .uk-container { max-width: 1080px; }
-    .uk-text-muted { color: var(--muted) !important; }
-    .site-header { border-bottom: 1px solid var(--line); }
-    .topbar, .links, .actions { display: flex; flex-wrap: wrap; align-items: center; gap: .65rem 1.25rem; }
-    .topbar { justify-content: space-between; padding-block: 1rem; }
-    .brand { font-weight: 700; }
-    .hero { background: var(--tint); padding-block: clamp(3.5rem, 9vw, 7.25rem); }
-    .role { color: var(--accent); font-weight: 650; }
-    .intro { font-size: clamp(1.05rem, 2.5vw, 1.32rem); max-width: 37rem; margin-block: 1.5rem; }
-    .hero-aside { border-left: 1px solid var(--line); padding-left: 1.35rem; }
-    .hero-aside p:last-child { margin-bottom: 0; }
-    .actions { margin-top: 1.75rem; }
-    .uk-button { border-radius: 6px; text-transform: none; font: inherit; font-weight: 650; line-height: 1.35; padding: .7rem 1.15rem; }
-    .uk-button-primary, .uk-button-primary:hover, .uk-button-primary:focus { background: var(--accent); color: #fff; }
-    .uk-button-default { border-color: var(--line); color: var(--ink); }
-    .uk-section { padding-block: clamp(2.85rem, 7vw, 5rem); }
-    .band + .band, footer { border-top: 1px solid var(--line); }
-    .panel { box-sizing: border-box; border: 1px solid var(--line); border-radius: 12px; padding: clamp(1.1rem, 3vw, 1.65rem); height: 100%; }
-    .panel h3 { margin-top: 0; }
-    .panel > :last-child { margin-bottom: 0; }
-    .metric { display: block; color: var(--accent); font-size: clamp(1.55rem, 3.3vw, 2.35rem); line-height: 1.1; letter-spacing: -.045em; margin-bottom: .45rem; }
-    .job + .job { border-top: 1px solid var(--line); margin-top: 1.75rem; padding-top: 1.75rem; }
-    .job h3 { margin-top: 0; }
-    li + li { margin-top: .35rem; }
-    .stack { color: var(--accent); font-size: .9rem; }
-    .contacts { background: var(--tint); }
-    footer { padding-block: 1.35rem; }
-    @media print {
-      body, .hero, .contacts { background: #fff; color: #000; }
-      .site-header, .actions, footer { display: none !important; }
-      .hero, .uk-section { padding-block: 1rem; }
-      .panel, .job { break-inside: avoid; }
-      h2, h3 { break-after: avoid; }
-    }
-  </style>
+  <link rel="stylesheet" href="css/site.css">
+  <script src="js/site.js" defer></script>
 </head>
 <body id="top">
   <header class="site-header">
@@ -80,6 +38,8 @@
             </div>
           </div>
           <div class="uk-width-1-3@m">
+            <img class="hero-portrait" src="images/vasily-pupkin.webp" width="640" height="800"
+                 alt="Сгенерированный портрет Василия Пупкина">
             <div class="hero-aside">
               <p><strong>Дмитров · Москва</strong><br><span class="uk-text-muted">Удалённо или гибрид</span></p>
               <p class="links"><a href="https://github.com/av141300-sketch">GitHub</a></p>
@@ -192,8 +152,5 @@
   <footer>
     <div class="uk-container topbar"><span>Василий Пупкин · Head of Digital</span><a href="#top">Наверх</a></div>
   </footer>
-  <script>
-    document.querySelector('#print').addEventListener('click', () => window.print());
-  </script>
 </body>
 </html>
