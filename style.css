@@ -8,3 +8,35 @@ body{margin:0;background:var(--bg);color:var(--text);font:17px/1.45 Arial,sans-s
 .source{display:inline-block;color:var(--sub);font-size:16px;text-decoration:underline;text-underline-offset:4px}
 .end{margin-top:32px}
 @media(max-width:760px){#lab .stages button{font-size:16px;padding:12px}.answer h3{font-size:22px}.intro figure{width:150px}}
+.mascot{padding:0;display:block;width:100%;border-radius:18px;transition:transform .2s}
+.mascot:hover{opacity:1;transform:translateY(-4px)}
+.cartoon{padding:0;overflow:hidden;background:#fcf6e6;color:#102e28;width:min(470px,92vw,100vh)}
+.cartoon svg{display:block;width:100%;max-height:52vh}
+.cartoon .dismiss{position:absolute;right:10px;top:10px;border-radius:50%;background:#142b27;color:white;width:38px;height:38px;font-size:24px;z-index:1}
+.subtitle{display:grid;place-items:center;text-align:center;font-size:clamp(18px,5vw,24px);font-weight:bold;min-height:4em;padding:10px;background:#193d33;color:white}
+.controls{display:flex;justify-content:space-between;gap:6px;padding:12px;font-size:14px}
+.controls button{padding:10px;border-radius:24px}
+.controls .again{background:#d5f568}
+.gran,.cartoon[data-scene="1"] .cat{display:none}
+.cartoon[data-scene="1"] .gran{display:block}
+.cat{transform-origin:265px 160px;animation:cutIn .21s ease-out}
+.head{animation:react 1.8s ease-out both;transform-origin:245px 170px}
+.brows{animation:raise .54s ease-in-out}
+.blink,.mouth{transform-box:fill-box;transform-origin:center}
+.blink{animation:blinkFilm 1.45s infinite}
+.mouth{animation:talk .48s linear infinite}
+.gran .mouth{animation-duration:.65s}
+.cartoon[data-scene="2"] .mouth{display:none}
+.cartoon[data-scene="2"] .cat{animation:closeUp .25s ease-out both}
+@keyframes cutIn{from{transform:scale(1.12)}}
+@keyframes closeUp{to{transform:scale(1.35)}}
+@keyframes react{0%{transform:rotate(-4deg)}30%{transform:rotate(4deg)}100%{transform:rotate(-2deg)}}
+@keyframes raise{50%{transform:translateY(-5px)}}
+@keyframes blinkFilm{0%,73%,82%,100%{transform:scaleY(1)}77%{transform:scaleY(.08)}}
+@keyframes talk{0%,48%,100%{transform:scaleY(.1)}20%{transform:scale(.85,1)}70%{transform:scale(1,.65)}}
+@media(prefers-reduced-motion:reduce){.cartoon *{animation:none}.mascot:hover{transform:none}}
+@media(max-height:430px){.cartoon{max-height:94vh;overflow:auto}.cartoon svg{max-height:44vh}.subtitle{min-height:0;font-size:17px}.controls{padding:3px}}
+#skills .grid a:last-child:nth-child(odd){grid-column:1/-1}
+.prompt{padding:20px;border:1px solid var(--edge);border-radius:15px}
+.prompt summary{cursor:pointer;font-weight:bold}
+.prompt p:last-child{margin-bottom:0}

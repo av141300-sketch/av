@@ -1,6 +1,13 @@
 const pages=[
 ['','Главная','Возьму на себя управление digital в вашей компании','Руковожу командой, развиваю сайты и проверяю, как расходы на рекламу превращаются в продажи.','Держу всё в поле зрения'],
-['team','Управление командой','Помогаю маркетингу и продажам договориться','Когда отделы по-разному оценивают заявки, начинаю с конкретных обращений и правил, по которым их разбирают.','Сначала послушаем команду',
+['?topic=people','Управление digital-командой','Собираю специалистов вокруг общей задачи','Руковожу программистами, дизайнерами, верстальщиками, маркетологами, директологами, SEO-специалистами и аналитиками. Расставляю приоритеты, распределяю нагрузку и договариваюсь с каждым о результате.','Кто за что отвечает?',
+'Команда занята, а запуск всё время переносится. Почему?',
+'Маркетолог готовит предложение, дизайнер и верстальщик — страницу, программист подключает форму к CRM, директолог готовит кампанию. На планёрке выясняется, что срок снова под угрозой. Что мешает запуску?',
+[
+['Всё срочно','Соберу задачи в одном списке и выясню, какие из них действительно блокируют запуск. Например, без передачи заявок в CRM реклама под угрозой, а дополнительный баннер можно выпустить позже.','Согласую с заказчиками, что переносим и почему. Назначу ответственного за запуск и зафиксирую, какую текущую задачу снимаем, если появляется новая срочная работа.'],
+['Все ждут программиста','Разберу очередь вместе с разработчиком. Выясню, где нужны его знания, а где коллегам не хватает описания полей формы, доступов или тестовых данных.','Разработчик и верстальщик согласуют формат передачи данных. Верстальщик проверит интерфейс на тестовом ответе, аналитик подготовит проверку событий. Для поддержки интеграции обучим второго специалиста.'],
+['Бесконечные правки','Сравню исходную задачу и последние замечания. Если маркетолог меняет предложение уже после вёрстки, уточню, кто утверждает текст и на каком этапе.','До макета маркетолог согласует условия акции. Дизайнер покажет мобильный сценарий, верстальщик и программист проверят форму. Директолог запустит трафик после контрольной заявки. На следующем запуске сравню число возвратов на доработку.']]],
+['team','Связь продаж и маркетинга','Разбираю споры продаж и маркетинга о качестве заявок','Сопоставляю рекламные запросы, обращения и причины отказов в CRM. Вместе с обоими отделами определяю, что считать целевой заявкой и кто отвечает за следующий шаг.','Сначала послушаем команду',
 '«Маркетинг привёл мусор». Что стоит за отказами?',
 'На встрече открываю обезличенные карточки из CRM. Какую причину отказа видим чаще всего?',
 [
@@ -60,10 +67,25 @@ const pages=[
 ['Есть ID платежа','Запрошу текущий статус по идентификатору. Отсутствие ответа на сайте само по себе не говорит об отказе банка.','При успешной оплате обновим заказ один раз. Пока статус не окончательный, покажем клиенту, что платёж проверяется.'],
 ['Есть только ключ','Проверю время первой попытки и исходные параметры. Для повтора той же операции важны и ключ идемпотентности, и неизменное тело запроса.','В пределах срока действия ключа повторим тот же запрос. После истечения срока сначала сверим операции, чтобы не создать второй платёж.'],
 ['Нет идентификаторов','Сверю время, сумму и доступные сведения о заказе с операциями в личном кабинете. Совпадения суммы недостаточно.','Приостановлю автоматические повторы до сверки. Поставлю команде задачу сохранять ключ операции до отправки запроса.']],
-['ЮKassa · идемпотентность запросов','https://yookassa.ru/developers/using-api/interaction-format']]
+['ЮKassa · идемпотентность запросов','https://yookassa.ru/developers/using-api/interaction-format']],
+['?topic=ai','ИИ в работе','Применяю ИИ от создания сайта до анализа продаж','Этот сайт я тоже делаю с помощью ИИ. Вместе с ним прорабатываю структуру, пишу код и проверяю, как страницу увидит работодатель.','А что проверим сами?',
+'Что поручить ИИ на каждом этапе?',
+'Выберите задачу. Покажу пример запроса и объясню, как оценю ответ.',
+[
+['Создание сайта','Соберу рабочий прототип, чтобы проверить идею до полноценной разработки. Здесь важен путь от первого экрана до скачивания резюме.','Попрошу человека, который впервые открыл сайт на телефоне, найти пример решения и скачать PDF. Посмотрю, где он остановится.','Собери адаптивную HTML-страницу для руководителя Digital. На первом экране покажи специализацию и кнопку скачивания резюме. Ниже размести направления работы. Используй только факты из брифа.'],
+['Дизайн и контент','Подготовлю варианты заголовка, текста и иллюстрации. На этом сайте рысь объединяет разделы, а её подписи передают смысл каждой задачи.','Проверю, понятна ли услуга без картинки, совпадают ли обещания с условиями и читается ли текст на узком экране.','Предложи два первых экрана по описанию услуги. Один начни с проблемы клиента, другой с результата. Для каждого дай заголовок, пояснение, действие и идею иллюстрации. Отметь утверждения, которые требуют подтверждения.'],
+['Код и тестирование','Попрошу найти причину повторной отправки формы и предложить исправление вместе с тестами.','Проверю двойной клик, медленный ответ и повтор после ошибки. Убедюсь, что новая заявка того же клиента проходит отдельно.','Изучи код формы и обработчика. Проследи путь одной заявки. Покажи, где возможен дубль, предложи минимальную правку и тесты. Укажи, какие предположения нужно проверить на сервере.'],
+['SEO и реклама','Разберу выгрузку запросов из Яндекс Директа и Вебмастера. Найду группы, для которых нет подходящих страниц.','Сверю спорные запросы с ассортиментом и продажами. Например, «бесплатная доставка» может привести покупателя. Решение о минус-словах приму после проверки.','Сгруппируй запросы по намерению покупателя. Подбери страницу из приложенного списка. Если подходящей нет, оставь поле пустым. Отдельно выведи неоднозначные запросы и объясни сомнения.'],
+['CRM и обращения','Разберу обезличенные диалоги. Если модель записала «Спасибо, подумаю» в отказы из-за цены, попрошу показать, на каких словах основан вывод.','Сравню ответы с разметкой менеджеров на отдельной выборке. Посчитаю ложные отказы и время на исправления. Если проверка занимает столько же, сколько ручной разбор, пересмотрю задачу.','Выдели темы обращения и приведи точную цитату для каждой. Отдельно укажи, отказался ли клиент от покупки. Если отказ или его причина не названы прямо, напиши «неизвестно».'],
+['Анализ продаж','Сопоставлю обезличенные данные о расходах, заказах и возвратах. Попрошу найти каналы, где заявки дешевеют, а привлечение покупателя дорожает.','Сверю суммы с CRM и рекламным кабинетом. Пересчитаю один канал вручную и сравню группы с одинаковым сроком наблюдения. Перед изменением бюджета проверю маржу.','По таблице рассчитай стоимость заявки и оплаченного заказа по каналам и неделям. Покажи формулы. Отметь пропуски, дубли и неполные периоды. Отдели наблюдения от гипотез и предложи способ проверить каждую гипотезу.']]]
 ]
-const index=pages.findIndex(p=>'/'+p[0]===location.pathname),p=pages[index],main=document.querySelector('main')
-const links=pages.slice(1).map(([path,name],i)=>`<a href="/${path}"><small>0${i+1}</small>${name}<span>↗</span></a>`).join('')
+const topic=location.pathname==='/'?new URLSearchParams(location.search).get('topic'):null
+const route=['people','ai'].includes(topic)?'/?topic='+topic:location.pathname
+const aiPage=topic==='ai'
+const index=pages.findIndex(p=>'/'+p[0]===route),p=pages[index],main=document.querySelector('main')
+const number=n=>String(n).padStart(2,'0')
+const illustrations={'':0,'?topic=people':1,team:7,dev:2,sites:3,seo:4,ads:5,analytics:6,crm:7,code:8,'?topic=ai':6}
+const links=pages.slice(1).map(([path,name],i)=>`<a href="/${path}"><small>${number(i+1)}</small>${name}<span>↗</span></a>`).join('')
 function sync(){theme.textContent=document.documentElement.dataset.theme==='dark'?'☀ Светлая':'☾ Тёмная'}
 sync()
 theme.onclick=()=>{localStorage.theme=document.documentElement.dataset.theme=localStorage.theme==='dark'?'light':'dark';sync()}
@@ -97,16 +119,19 @@ menu.innerHTML=links+'<a href="/stats">Статистика сайта ↗</a>'+
 document.title=(p?p[1]:'Статистика')+' · Василий Пупкин'
 if(!p){main.innerHTML=stats(s);return}
 let next=pages[(index+1)%pages.length]
-main.innerHTML=`<div class="hero"><section class="wrap intro"><label>${index?'0'+index+' / '+p[1]:'Head of Digital · 20 лет в digital'}</label><h1>${p[2]}</h1><figure><img src="/design04/lynx${index}.jpg" alt="Рысь в круглых очках" width="408" height="408"><figcaption>${p[4]}</figcaption></figure><p>${p[3]}</p>${index?'<a href="#lab">Разбор решения ↓</a>':cta}</section></div>`+
+main.innerHTML=`<div class="hero"><section class="wrap intro"><label>${index?number(index)+' / '+p[1]:'Head of Digital · 20 лет в digital'}</label><h1>${p[2]}</h1><figure><img src="/design04/lynx${illustrations[p[0]]}.jpg" alt="Рысь в круглых очках" width="408" height="408"><figcaption>${p[4]}</figcaption></figure><p>${p[3]}</p>${index?'<a href="#lab">Разбор решения ↓</a>':cta}</section></div>`+
 (!index?`<section class="wrap" id="skills"><h2>За что я отвечаю</h2><div class="grid">${links}</div><a class="banner" href="/stats">Как этот сайт приводит к скачиванию резюме? <span>Статистика ↗</span></a></section>`:
 `<section class="wrap" id="lab"><label>Лаборатория / Разбор ситуации</label><h2>${p[5]}</h2><p>${p[6]}</p>
 <div class="grid stages" role="group" aria-label="Выберите ситуацию">${p[7].map(([name],i)=>`<button data-i="${i}" aria-pressed="${!i}">${name}</button>`).join('')}</div>
-<article class="answer" aria-live="polite"><h3>Что проверю</h3><p id="check"></p><h3>Моё решение</h3><p id="action"></p></article>
+<article class="answer" aria-live="polite"><h3>${aiPage?"Что поручаю ИИ":"Что проверю"}</h3><p id="check"></p><h3>${aiPage?"Как проверяю результат":"Моё решение"}</h3><p id="action"></p></article>
 ${p[8]?`<a class="source" href="${p[8][1]}" target="_blank" rel="noopener">${p[8][0]} ↗</a>`:''}
+${aiPage?`<details class="prompt"><summary>Какую инструкцию я дам ИИ</summary>
+<p id="aiPrompt"></p></details>`:''}
 <div class="end">${cta}<a href="/${next[0]}">Далее · ${next[1]} →</a></div></section>`)
 if(index){
  const buttons=main.querySelectorAll('[data-i]')
  function choose(i){
+  if(aiPage)document.getElementById('aiPrompt').textContent=p[7][i][3]
   buttons.forEach((button,k)=>button.setAttribute('aria-pressed',i===k))
   document.getElementById('check').textContent=p[7][i][1]
   document.getElementById('action').textContent=p[7][i][2]
@@ -114,6 +139,7 @@ if(index){
  buttons.forEach((button,i)=>button.onclick=()=>choose(i))
  choose(0)
 }
+if(index===0)installCartoon(main.querySelector("figure"))
 if(location.hash)document.getElementById(location.hash.slice(1))?.scrollIntoView()
 }
 menu.addEventListener('click',e=>{if(e.target.closest('a'))toggle.click()})
@@ -137,7 +163,8 @@ a.removeAttribute('aria-busy');dialog.showModal()
 render()
 async function refreshCounts(){
  if(document.hidden||document.querySelector('dialog[open]'))return
- const s=await api()
+ const s=await api().catch(()=>null)
+ if(!s)return
  document.querySelectorAll('.count').forEach(v=>v.textContent=s.total)
  if(!p)main.innerHTML=stats(s)
 }
@@ -146,3 +173,104 @@ window.addEventListener('pageshow',e=>{if(e.persisted)refreshCounts()})
 document.addEventListener('keydown',e=>{
  if(e.key==='Escape'&&!menu.hidden)toggle.click()
 })
+
+function installCartoon(figure){
+ const trigger=document.createElement('button')
+ trigger.className='mascot'
+ trigger.type='button'
+ trigger.setAttribute('aria-label','Посмотреть мультфильм с рысью')
+ trigger.setAttribute('aria-haspopup','dialog')
+ figure.prepend(trigger)
+ trigger.append(figure.querySelector('img'))
+ const film=document.createElement('dialog')
+ film.className='cartoon'
+ film.setAttribute('aria-label','Рысь или сова?')
+ film.innerHTML=`
+ <button class="dismiss" aria-label="Закрыть мультфильм" autofocus>×</button>
+ <svg viewBox="0 0 480 305" aria-hidden="true" stroke="#102e28" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+ <g class="cat">
+ <image href="/design04/lynx0.jpg" x="0" y="-7" width="480" height="480"/>
+ <g transform="translate(267 196)">
+ <g class="mouth" fill="#4a241a" stroke="#12291f" stroke-width="2">
+ <path d="M-16 -1Q-6 0 0 -4Q6 0 16 -1Q4 17 -7 10Z"/>
+ <path d="M-7 8Q0 2 7 7Q1 13 -7 8" fill="#e68663" stroke="none"/>
+ </g></g>
+ </g>
+ <g class="gran" stroke="#2b2426" stroke-width="2.6">
+ <defs>
+ <linearGradient id="winter" x2="0" y2="1"><stop stop-color="#e9e6dd"/><stop offset="1" stop-color="#fff8e8"/></linearGradient>
+ <linearGradient id="coat"><stop stop-color="#242027"/><stop offset=".35" stop-color="#655d59"/><stop offset=".61" stop-color="#413b3d"/><stop offset="1" stop-color="#211f25"/></linearGradient>
+ <linearGradient id="wool" x2=".2" y2="1"><stop stop-color="#e64c52"/><stop offset=".58" stop-color="#ba223a"/><stop offset="1" stop-color="#6d1329"/></linearGradient>
+ <radialGradient id="skin" cx=".56" cy=".4" r=".62"><stop stop-color="#ffdfbe"/><stop offset=".76" stop-color="#efb393"/><stop offset="1" stop-color="#c8816d"/></radialGradient>
+ <path id="tree" d="M0 205L9 95L-8 57L-31 39L-13 50L-29 5L-4 57L12 82L20 28L8 -12L24 21L32 -10L26 52L48 15L58 12L39 36L26 62L16 106L13 202Z"/>
+ </defs>
+ <g stroke="none">
+ <path fill="url(#winter)" d="M0 0H480V305H0Z"/>
+ <path fill="#d2c5b5" d="M0 101H30V81H109V128H162V182H0ZM347 114H409V97H480V178H347Z"/>
+ <path fill="#acaf83" d="M0 177L480 158V305H0Z"/>
+ <path fill="#e5d7c7" d="M480 178L323 182L130 305H480Z"/>
+ <g fill="#978c82"><use href="#tree" x="19" y="-19"/><use href="#tree" x="78" y="-24"/><use href="#tree" x="340" y="-37"/><use href="#tree" x="399" y="-34"/></g>
+ <g fill="#574d46"><use href="#tree" transform="translate(121 -86) scale(1.5)"/><use href="#tree" transform="translate(451 -30)"/></g>
+ </g>
+ <path d="M-5 271L172 201M-5 285L172 211M15 277V306M61 259V306M98 244V305" fill="none" stroke="#40544b" stroke-width="5"/>
+ <path fill="url(#coat)" d="M66 312L97 221Q103 201 139 186L181 168L292 163L355 182Q384 196 390 232L421 312Z"/>
+ <path fill="#26232a" d="M130 305L139 227L123 201L153 187L170 198L149 213L166 274L155 242L148 305M350 305L339 259L352 227L343 212L360 199L373 217L369 267L382 305"/>
+ <path d="M146 209L207 242L235 240M159 264L212 282L227 275M267 242L324 230M270 280L329 269M249 209L252 310" fill="none" stroke="#282328" stroke-width="6"/>
+ <path d="M156 203L204 233M173 261L215 274M281 233L315 226M247 240L249 304" stroke="#968880" fill="none" stroke-width="3"/>
+ <g class="head">
+ <path fill="#38323a" d="M182 129Q156 98 190 62L297 65Q334 74 325 123L290 156Z"/>
+ <path fill="url(#skin)" d="M183 84Q177 112 190 137Q193 150 218 160L233 178Q246 190 261 167L285 154Q301 145 304 105L297 69L202 60Z"/>
+ <path fill="url(#wool)" d="M180 121Q163 98 171 65Q173 40 193 32Q213 9 253 15Q303 15 309 56L312 94Q297 74 264 72Q195 66 180 121Z"/>
+ <path fill="url(#wool)" d="M173 78Q200 39 304 52L312 63L314 93Q295 69 247 75Q196 75 183 114Q170 105 173 78Z"/>
+ <path fill="none" stroke="#ef6570" d="M195 43Q218 19 258 23M190 72Q214 57 269 58"/>
+ <g class="brows" fill="#583027" stroke="none"><path d="M199 98Q206 84 229 91L231 96Q212 92 199 98M253 90Q277 82 288 95L255 95Z"/></g>
+ <g class="blink" fill="#fff3dc"><path d="M204 105Q215 96 228 104Q218 113 204 105M255 102Q268 93 281 101Q270 109 255 102"/>
+ <path d="M216 103V105M267 100V102" stroke-width="7"/></g>
+ <path d="M201 110Q213 118 225 111M259 109Q273 114 284 105M237 103L231 121Q244 127 254 120M226 125Q217 130 216 141M263 122Q273 128 275 138M236 153Q245 150 252 152" fill="none" stroke="#ad6455" stroke-width="2"/>
+ <g fill="#c96151" opacity=".25" stroke="none"><ellipse cx="207" cy="122" rx="13" ry="8"/><ellipse cx="281" cy="119" rx="13" ry="8"/></g>
+ <g transform="translate(245 139) rotate(-5)"><path class="mouth" fill="#582d2a" d="M-16 0Q-1 -9 16 0Q1 12 -16 0Z"/></g>
+ </g>
+ <path fill="#211e21" d="M243 215Q201 209 163 184Q147 171 168 145Q177 135 215 152L243 185L261 158Q303 135 318 145Q344 172 319 191L254 216L248 191Z"/>
+ <path fill="#ded6c4" d="M248 188L243 215L253 213Z"/>
+ </g> </svg>
+ <div class="subtitle" aria-live="polite"></div>
+ <div class="controls"><button class="voice"></button><button class="again">↻ Ещё раз</button></div>`
+ document.body.append(film)
+ const lines=['Привет! Я маскот этого сайта.','А-а-а, а я думала, сова!']
+ const synth=window.speechSynthesis
+ const voice=film.querySelector('.voice')
+ const subtitle=film.querySelector('.subtitle')
+ let muted=false,timer,speech
+ function stop(){
+  clearTimeout(timer)
+  if(speech){speech.onend=speech.onerror=null;synth.cancel();speech=null}
+ }
+ function play(scene=0){
+  stop()
+  film.dataset.scene=scene
+  subtitle.textContent=lines[scene]||'Рысь. В очках.'
+  const voices=synth?.getVoices().filter(v=>/^ru\b/i.test(v.lang))||[]
+  voice.disabled=!synth
+  voice.textContent=!synth?'Без озвучки':muted?'Включить звук':'Выключить звук'
+  if(scene===2)return
+  const advance=()=>play(scene+1)
+  timer=setTimeout(advance,scene ? 2300 : 1850)
+  if(!muted&&synth){
+   const u=speech=new SpeechSynthesisUtterance(lines[scene])
+   u.lang='ru-RU'
+   if(voices.length)u.voice=voices[scene%voices.length]
+   u.pitch=scene ? 1.03 : 1.08
+   u.rate=scene ? 1.18 : 1.36
+   u.onstart=()=>{if(speech===u){clearTimeout(timer);timer=setTimeout(advance,4200)}}
+   u.onend=()=>{if(speech===u){clearTimeout(timer);timer=setTimeout(advance,110)}}
+   u.onerror=()=>{if(speech===u)voice.textContent='Без озвучки'}
+   synth.speak(u)
+  }
+ }
+ trigger.onclick=()=>{film.showModal();play()}
+ film.querySelector('.again').onclick=()=>play()
+ film.querySelector('.dismiss').onclick=()=>film.close()
+ voice.onclick=()=>{muted=!muted;play(muted?Number(film.dataset.scene):0)}
+ film.onclose=stop
+ film.onclick=e=>{if(e.target===film)film.close()}
+}
